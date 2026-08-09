@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GameZone: laptops, periféricos y accesorios gamer con la mejor tecnología al mejor precio.">
+  <meta name="author" content="Programación Web - Unitrópico">
+  <title>GameZone | Tu tienda de tecnología gamer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera-sitio">
+    <nav class="navbar">
+      <a href="#inicio" class="logo">Game<span>Zone</span></a>
+      <ul class="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#ofertas">Ofertas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <!-- Reto de cierre 2: pulso continuo aplicado a un elemento distinto del botón de oferta -->
+      <button class="carrito-icono" aria-label="Ver carrito, 2 productos">
+        🛒
+        <span class="carrito-badge">2</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO / PORTADA CON PARALLAX (JS) ===================== -->
+    <section class="hero" id="inicio">
+
+      <!-- Capa 1 · fondo lejano: cielo de circuitos, casi inmóvil -->
+      <div class="capa capa-fondo" data-velocidad="0.10" aria-hidden="true"></div>
+
+      <!-- Capa 2 · resplandor: aura de luz difusa -->
+      <div class="capa capa-resplandor" data-velocidad="0.25" aria-hidden="true"></div>
+
+      <!-- Capa 3 · circuito: líneas de PCB decorativas -->
+      <div class="capa capa-circuito" data-velocidad="0.45" aria-hidden="true">
+        <svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+          <path d="M0 120 H220 V260 H480 V80 H800" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M0 420 H160 V320 H520 V500 H800" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="220" cy="120" r="6" fill="currentColor"/>
+          <circle cx="480" cy="260" r="6" fill="currentColor"/>
+          <circle cx="160" cy="420" r="6" fill="currentColor"/>
+          <circle cx="520" cy="320" r="6" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <!-- Capa 4 · producto estrella: laptop gamer -->
+      <div class="capa capa-producto" data-velocidad="0.70" aria-hidden="true">
+        <div class="laptop-gamer">
+          <div class="laptop-pantalla">
+            <div class="laptop-brillo"></div>
+          </div>
+          <div class="laptop-base"></div>
+        </div>
+      </div>
+
+      <!-- Capa 5 · oferta: insignia de descuento -->
+      <div class="capa capa-oferta" data-velocidad="0.95" aria-hidden="true">
+        <span class="badge-oferta">-30% HOY</span>
+      </div>
+
+      <!-- Capa 6 (reto de cierre) · audífonos gamer flotando -->
+      <div class="capa capa-audifonos" data-velocidad="0.55" aria-hidden="true">
+        <svg class="audifonos-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gradAudifonosCopa" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="var(--morado)"/>
+              <stop offset="100%" stop-color="var(--superficie)"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Diadema -->
+          <path d="M20 80 C20 28 140 28 140 80" fill="none" stroke="var(--cian)" stroke-width="9" stroke-linecap="round"/>
+
+          <!-- Copa izquierda -->
+          <rect x="8" y="66" width="34" height="54" rx="17" fill="url(#gradAudifonosCopa)" stroke="var(--cian)" stroke-width="3"/>
+          <circle cx="25" cy="93" r="5" fill="var(--cian)" opacity="0.9"/>
+
+          <!-- Copa derecha -->
+          <rect x="118" y="66" width="34" height="54" rx="17" fill="url(#gradAudifonosCopa)" stroke="var(--cian)" stroke-width="3"/>
+          <circle cx="135" cy="93" r="5" fill="var(--cian)" opacity="0.9"/>
+
+          <!-- Micrófono gamer -->
+          <path d="M118 100 C98 108 94 124 108 132" fill="none" stroke="var(--cian)" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="108" cy="132" r="4" fill="var(--cian)"/>
+        </svg>
+      </div>
+
+      <div class="hero-titulo">
+        <h1>Game<span class="acento">Zone</span></h1>
+        <p>Equipa tu setup con el poder que necesitas para ganar</p>
+        <a class="btn-comprar" href="#catalogo">Ver catálogo</a>
+      </div>
+    </section>
+
+    <!-- ===================== CATÁLOGO ===================== -->
+    <section class="catalogo" id="catalogo">
+      <h2 class="titulo-seccion">Catálogo gamer</h2>
+      <p class="subtitulo-seccion">Todo lo que tu equipo necesita, en un solo lugar</p>
+
+      <div class="grid-productos">
+
+        <article class="producto reveal">
+          <div class="producto-imagen producto-imagen--laptop" aria-hidden="true"></div>
+          <h3>Laptop Gamer Phantom X</h3>
+          <p class="producto-precio">$4.899.000</p>
+          <a href="#" class="btn-producto">Agregar al carrito</a>
+        </article>
+
+        <article class="producto reveal">
+          <div class="producto-imagen producto-imagen--mouse" aria-hidden="true"></div>
+          <h3>Mouse Gamer RGB Viper</h3>
+          <p class="producto-precio">$189.900</p>
+          <a href="#" class="btn-producto">Agregar al carrito</a>
+        </article>
+
+        <article class="producto reveal">
+          <div class="producto-imagen producto-imagen--teclado" aria-hidden="true"></div>
+          <h3>Teclado Mecánico Nova</h3>
+          <p class="producto-precio">$349.900</p>
+          <a href="#" class="btn-producto">Agregar al carrito</a>
+        </article>
+
+        <article class="producto reveal">
+          <div class="producto-imagen producto-imagen--audifonos" aria-hidden="true"></div>
+          <h3>Audífonos Gamer Sonic Pro</h3>
+          <p class="producto-precio">$259.900</p>
+          <a href="#" class="btn-producto">Agregar al carrito</a>
+        </article>
+
+        <article class="producto reveal">
+          <div class="producto-imagen producto-imagen--monitor" aria-hidden="true"></div>
+          <h3>Monitor 27" 144Hz</h3>
+          <p class="producto-precio">$1.299.000</p>
+          <a href="#" class="btn-producto">Agregar al carrito</a>
+        </article>
+
+        <article class="producto reveal">
+          <div class="producto-imagen producto-imagen--control" aria-hidden="true"></div>
+          <h3>Control Inalámbrico ProStick</h3>
+          <p class="producto-precio">$229.900</p>
+          <a href="#" class="btn-producto">Agregar al carrito</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== BANNER DE OFERTAS · PARALLAX CSS PURO ===================== -->
+    <section class="parallax-css" id="ofertas">
+      <div class="parallax-css-contenido">
+        <p class="eyebrow">Solo por tiempo limitado</p>
+        <h2>Gamer Week: hasta 40% de descuento</h2>
+        <p>En laptops, periféricos y sillas gamer seleccionadas</p>
+        <a href="#catalogo" class="btn-comprar btn-comprar--claro">Aprovechar oferta</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie-sitio" id="contacto">
+    <div class="pie-columna">
+      <p class="logo pie-logo">Game<span>Zone</span></p>
+      <p>Tu tienda de tecnología gamer. Envíos a toda Colombia.</p>
+    </div>
+    <div class="pie-columna">
+      <h4>Contacto</h4>
+      <p>contacto@gamezone.co</p>
+      <p>+57 300 000 0000</p>
+      <p>Yopal, Casanare, Colombia</p>
+    </div>
+    <div class="pie-columna">
+      <h4>Síguenos</h4>
+      <ul class="redes">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">TikTok</a></li>
+        <li><a href="#">YouTube</a></li>
+      </ul>
+    </div>
+    <p class="pie-derechos">&copy; 2026 GameZone. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/parallax.js"></script>
+  <!-- Actividad: aparición escalonada y pulso continuo -->
+  <script src="js/efectos.js"></script>
+</body>
+</html>
